@@ -1,0 +1,7 @@
+2025-08-28 09:31:54,904 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-28 09:41:53,749 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-28 10:09:13,971 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-28 10:20:37,008 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-28 11:32:54,583 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-28 12:43:51,445 WARN  Failed login attempt for 'rahul@gmail.com' from IP 127.0.0.1 - Invalid credentials
+2025-08-28 12:44:08,960 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1

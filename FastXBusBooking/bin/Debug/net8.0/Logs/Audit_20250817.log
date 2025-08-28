@@ -1,0 +1,5 @@
+2025-08-17 16:44:28,741 WARN  Failed login attempt for 'string' from IP 127.0.0.1 - Invalid credentials
+2025-08-17 16:45:10,420 INFO  User 'amalan@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-17 19:52:34,041 INFO  User 'amalan@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-17 21:12:55,307 INFO  User 'amalan@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-17 21:17:54,073 WARN  Failed login attempt for '' from IP 127.0.0.1 - Invalid credentials

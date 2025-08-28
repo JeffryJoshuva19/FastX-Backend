@@ -1,0 +1,1058 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\controllers\\busoperatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\controllers\\busoperatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\controllers\\buscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\controllers\\buscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\controllers\\routecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\controllers\\routecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\controllers\\seatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\controllers\\seatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\busrouterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\busrouterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbookingtest\\busservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|solutionrelative:fastxbusbookingtest\\busservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbookingtest\\seatservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|solutionrelative:fastxbusbookingtest\\seatservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\log4net.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\log4net.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\busamenity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\busamenity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\amenitymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\amenitymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\scheduleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\scheduleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\contexts\\fastxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\contexts\\fastxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\repositories\\schedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\repositories\\schedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbookingtest\\tokenservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|solutionrelative:fastxbusbookingtest\\tokenservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\interfaces\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\interfaces\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\bookingcancellation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\bookingcancellation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\searchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\searchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\searchresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\searchresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\paymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\paymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\repositories\\busrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\repositories\\busrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\bookingdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\bookingdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\paymentmethodmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\paymentmethodmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\seatresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\seatresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808091127_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FastXBusBooking\\Migrations\\20250808091127_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808090352_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FastXBusBooking\\Migrations\\20250808090352_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808090038_bookingdetails1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FastXBusBooking\\Migrations\\20250808090038_bookingdetails1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808085818_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FastXBusBooking\\Migrations\\20250808085818_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\migrations\\20250730170128_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\migrations\\20250730170128_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\paymentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\paymentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\repositories\\busoperatorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\repositories\\busoperatorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\bookingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\bookingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\bookingstatusmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\bookingstatusmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\interfaces\\iseatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\interfaces\\iseatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\repositories\\repositorydb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\repositories\\repositorydb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\registerbusoperatordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\registerbusoperatordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\userrolemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\userrolemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\seatrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\seatrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\repositories\\seatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\repositories\\seatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbookingtest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80D81653-B930-4C61-9F80-497F4AD8AEE9}|FastXBusBookingTest\\FastXBusBookingTest.csproj|solutionrelative:fastxbusbookingtest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\mappers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\mappers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\busdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\busdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\tokenuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\tokenuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\models\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\models\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\migrations\\20250731100412_seeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\migrations\\20250731100412_seeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|c:\\users\\amala\\source\\repos\\fastxbusbookingsolution\\fastxbusbooking\\migrations\\20250808100947_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E3EF90-7401-4D5D-A6EB-0668F8D757F6}|FastXBusBooking\\FastXBusBooking.csproj|solutionrelative:fastxbusbooking\\migrations\\20250808100947_bookingdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BusOperatorController.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\BusOperatorController.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Controllers\\BusOperatorController.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\BusOperatorController.cs",
+              "RelativeToolTip": "FastXBusBooking\\Controllers\\BusOperatorController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAuwPEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T14:35:57.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FastXBusBooking\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T06:40:58.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\Booking.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\Booking.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:02:12.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingDetail.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BookingDetail.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\BookingDetail.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BookingDetail.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\BookingDetail.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:54:31.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RouteController.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\RouteController.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Controllers\\RouteController.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\RouteController.cs",
+              "RelativeToolTip": "FastXBusBooking\\Controllers\\RouteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T05:54:59.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BusController.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\BusController.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Controllers\\BusController.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\BusController.cs",
+              "RelativeToolTip": "FastXBusBooking\\Controllers\\BusController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwD4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T05:13:33.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "FastXBusBooking\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T14:27:13.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\Payment.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\Payment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAzwA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:54:55.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FastXBusBooking\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T04:44:04.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SeatController.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\SeatController.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Controllers\\SeatController.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Controllers\\SeatController.cs",
+              "RelativeToolTip": "FastXBusBooking\\Controllers\\SeatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T09:35:51.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Program.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Program.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Program.cs",
+              "RelativeToolTip": "FastXBusBooking\\Program.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAqwIEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T04:42:49.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SeatServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\SeatServiceTests.cs",
+              "RelativeDocumentMoniker": "FastXBusBookingTest\\SeatServiceTests.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\SeatServiceTests.cs",
+              "RelativeToolTip": "FastXBusBookingTest\\SeatServiceTests.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAYwHsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T06:38:11.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "log4net.config",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\log4net.config",
+              "RelativeDocumentMoniker": "FastXBusBooking\\log4net.config",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\log4net.config",
+              "RelativeToolTip": "FastXBusBooking\\log4net.config",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-10T07:30:55.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BusRouteRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BusRouteRequestDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\BusRouteRequestDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BusRouteRequestDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\BusRouteRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:05:47.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BusServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\BusServiceTests.cs",
+              "RelativeDocumentMoniker": "FastXBusBookingTest\\BusServiceTests.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\BusServiceTests.cs",
+              "RelativeToolTip": "FastXBusBookingTest\\BusServiceTests.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAYwPMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:20:11.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BusAmenity.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BusAmenity.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\BusAmenity.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BusAmenity.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\BusAmenity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:45:01.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AmenityMaster.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\AmenityMaster.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\AmenityMaster.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\AmenityMaster.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\AmenityMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:37:48.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ScheduleResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\ScheduleResponseDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\ScheduleResponseDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\ScheduleResponseDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\ScheduleResponseDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:10:36.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FastXDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Contexts\\FastXDbContext.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Contexts\\FastXDbContext.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Contexts\\FastXDbContext.cs",
+              "RelativeToolTip": "FastXBusBooking\\Contexts\\FastXDbContext.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAYwO0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T15:30:11.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ScheduleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\ScheduleRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Repositories\\ScheduleRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\ScheduleRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Repositories\\ScheduleRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBQwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:14:58.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:14:52.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T08:58:00.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TokenServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\TokenServiceTests.cs",
+              "RelativeDocumentMoniker": "FastXBusBookingTest\\TokenServiceTests.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\TokenServiceTests.cs",
+              "RelativeToolTip": "FastXBusBookingTest\\TokenServiceTests.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwCoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T03:57:30.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Interfaces\\IBookingRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IBookingRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Interfaces\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T05:59:52.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookingCancellation.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BookingCancellation.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\BookingCancellation.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BookingCancellation.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\BookingCancellation.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:55:39.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SearchRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SearchRequestDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\SearchRequestDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SearchRequestDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\SearchRequestDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T17:35:44.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SearchResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SearchResponseDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\SearchResponseDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SearchResponseDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\SearchResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T17:36:07.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PaymentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\PaymentResponseDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\PaymentResponseDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\PaymentResponseDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\PaymentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T05:56:51.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BusRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\BusRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Repositories\\BusRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\BusRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Repositories\\BusRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA9wA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T05:56:19.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BookingDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BookingDetailDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\BookingDetailDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BookingDetailDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\BookingDetailDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:50:55.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PaymentMethodMaster.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\PaymentMethodMaster.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\PaymentMethodMaster.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\PaymentMethodMaster.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\PaymentMethodMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:38:46.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SeatDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SeatDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\SeatDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SeatDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\SeatDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:22:59.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SeatResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SeatResponseDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\SeatResponseDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SeatResponseDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\SeatResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T09:30:37.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20250808090352_bookingdetails.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808090352_bookingdetails.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Migrations\\20250808090352_bookingdetails.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808090352_bookingdetails.cs",
+              "RelativeToolTip": "FastXBusBooking\\Migrations\\20250808090352_bookingdetails.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:03:53.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20250808091127_bookingdetails.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808091127_bookingdetails.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Migrations\\20250808091127_bookingdetails.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808091127_bookingdetails.cs",
+              "RelativeToolTip": "FastXBusBooking\\Migrations\\20250808091127_bookingdetails.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:11:28.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "20250808100947_bookingdetails.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808100947_bookingdetails.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Migrations\\20250808100947_bookingdetails.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808100947_bookingdetails.cs",
+              "RelativeToolTip": "FastXBusBooking\\Migrations\\20250808100947_bookingdetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T10:09:47.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250808090038_bookingdetails1.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808090038_bookingdetails1.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Migrations\\20250808090038_bookingdetails1.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808090038_bookingdetails1.cs",
+              "RelativeToolTip": "FastXBusBooking\\Migrations\\20250808090038_bookingdetails1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:00:38.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20250808085818_bookingdetails.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808085818_bookingdetails.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Migrations\\20250808085818_bookingdetails.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250808085818_bookingdetails.cs",
+              "RelativeToolTip": "FastXBusBooking\\Migrations\\20250808085818_bookingdetails.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T08:58:20.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20250730170128_initialcreate.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250730170128_initialcreate.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Migrations\\20250730170128_initialcreate.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250730170128_initialcreate.cs",
+              "RelativeToolTip": "FastXBusBooking\\Migrations\\20250730170128_initialcreate.cs",
+              "ViewState": "AgIAAH0BAAAAAAAAAAAUwH8BAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T17:01:29.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Interfaces\\IPaymentService.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IPaymentService.cs",
+              "RelativeToolTip": "FastXBusBooking\\Interfaces\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:07:53.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PaymentRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\PaymentRequestDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\PaymentRequestDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\PaymentRequestDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\PaymentRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T05:56:17.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:04:38.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Interfaces\\IPaymentRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IPaymentRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Interfaces\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:00:40.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BusOperatorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\BusOperatorRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Repositories\\BusOperatorRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\BusOperatorRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Repositories\\BusOperatorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:37:39.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BookingRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BookingRequestDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\BookingRequestDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BookingRequestDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\BookingRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T05:53:49.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BookingStatusMaster.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BookingStatusMaster.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\BookingStatusMaster.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\BookingStatusMaster.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\BookingStatusMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:39:10.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ISeatService.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\ISeatService.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Interfaces\\ISeatService.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\ISeatService.cs",
+              "RelativeToolTip": "FastXBusBooking\\Interfaces\\ISeatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T09:33:48.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "RepositoryDB.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\RepositoryDB.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Repositories\\RepositoryDB.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\RepositoryDB.cs",
+              "RelativeToolTip": "FastXBusBooking\\Repositories\\RepositoryDB.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:36:54.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\User.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:43:09.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RegisterBusOperatorDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\RegisterBusOperatorDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\RegisterBusOperatorDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\RegisterBusOperatorDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\RegisterBusOperatorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:08:05.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "RegisterUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\RegisterUserDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\RegisterUserDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\RegisterUserDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\RegisterUserDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:29:25.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SeatRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SeatRequestDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\SeatRequestDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\SeatRequestDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\SeatRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T09:28:32.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UserRoleMaster.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\UserRoleMaster.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\UserRoleMaster.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\UserRoleMaster.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\UserRoleMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:36:27.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "SeatRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\SeatRepository.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Repositories\\SeatRepository.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Repositories\\SeatRepository.cs",
+              "RelativeToolTip": "FastXBusBooking\\Repositories\\SeatRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T09:36:38.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\Seat.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\Seat.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:53:36.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "FastXBusBookingTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBookingTest\\UnitTest1.cs",
+              "RelativeToolTip": "FastXBusBookingTest\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T03:35:38.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Services\\TokenService.cs",
+              "RelativeToolTip": "FastXBusBooking\\Services\\TokenService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwCoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T16:08:45.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Mappers\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Mappers\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Mappers\\MappingProfile.cs",
+              "RelativeToolTip": "FastXBusBooking\\Mappers\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T04:06:03.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "BusDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BusDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\BusDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\BusDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\BusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T05:49:52.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "TokenUser.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\TokenUser.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\TokenUser.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\TokenUser.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\TokenUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T16:09:17.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "FastXBusBooking\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:44:25.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:30:29.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Models\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Models\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "FastXBusBooking\\Models\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:30:01.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Interfaces\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Interfaces\\ITokenService.cs",
+              "RelativeToolTip": "FastXBusBooking\\Interfaces\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T16:07:25.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "20250731100412_seeding.cs",
+              "DocumentMoniker": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250731100412_seeding.cs",
+              "RelativeDocumentMoniker": "FastXBusBooking\\Migrations\\20250731100412_seeding.cs",
+              "ToolTip": "C:\\Users\\amala\\source\\repos\\FastXBusBookingSolution\\FastXBusBooking\\Migrations\\20250731100412_seeding.cs",
+              "RelativeToolTip": "FastXBusBooking\\Migrations\\20250731100412_seeding.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:04:13.338Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

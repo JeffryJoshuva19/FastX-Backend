@@ -1,0 +1,18 @@
+2025-08-27 10:18:07,046 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 10:22:21,604 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 10:49:32,331 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 10:55:19,998 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 11:18:47,308 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 11:24:45,796 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 15:25:28,917 WARN  Failed login attempt for 'Prabhu' from IP 127.0.0.1 - Invalid credentials
+2025-08-27 15:26:05,460 INFO  User 'prabhu@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 15:31:07,894 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 18:59:13,229 INFO  User 'jeffry@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 19:48:39,765 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 19:53:20,684 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 20:13:18,137 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 20:16:40,354 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 20:27:05,130 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 21:02:29,163 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 21:17:39,999 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
+2025-08-27 21:25:54,255 INFO  User 'rahul@gmail.com' logged in successfully from IP 127.0.0.1
